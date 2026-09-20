@@ -1,0 +1,11 @@
+robotframework
+robotframework-seleniumlibrary
+robotframework-browser
+robotframework-requests
+robotframework-jsonlibrary
+robotframework-datadriver
+robotframework-sshlibrary
+robotframework-faker
+openpyxl
+
+Command to install all : pip install -r requirements.txt
